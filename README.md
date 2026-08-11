@@ -58,6 +58,10 @@ It bridges incoming student emails (via direct **Gmail API synchronization** or 
 
 ```
 Academic MailOps/
+├── .env.example                    # Sample environment variables configuration
+├── .gitignore                      # Git ignore rules for node_modules, secrets & internal configs
+├── README.md                       # Documentation & quickstart guide
+├── package.json                    # Project dependencies & scripts
 ├── server.ts                       # Express backend server with Auth, RAG, Gemini & Gmail API endpoints
 ├── src/
 │   ├── App.tsx                     # Main dashboard application layout & state management
@@ -76,8 +80,6 @@ Academic MailOps/
 │   │   └── initialData.ts          # Seed data for IIT Mandi tenants, knowledge base & emails
 │   └── lib/
 │       └── firebase.ts             # Firebase Web SDK initialization & Google OAuth helper
-├── metadata.json                   # App manifest & capabilities configuration
-├── package.json                    # Project dependencies & build scripts
 ├── vite.config.ts                  # Vite configuration & server proxy setup
 └── tsconfig.json                   # TypeScript compiler configuration
 ```
@@ -175,3 +177,4 @@ Distributed under the MIT License. See `LICENSE` for more details.
 <div align="center">
   <sub>Developed for Student Affairs & Academic Operations | Built with Google Gemini API & React 19</sub>
 </div>
+

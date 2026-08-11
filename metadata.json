@@ -1,6 +1,0 @@
-{
-  "name": "Student Gmail AI Triage - IIT Mandi Portal",
-  "description": "AI-powered Student Gmail inbox triage system with live Gmail API sync, OAuth 2.0 / OIDC, RBAC, RAG knowledge base for course approvals, hostel leave & scholarship queries.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
